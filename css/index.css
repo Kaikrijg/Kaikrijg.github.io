@@ -1,6 +1,3 @@
-
-
-
 img{
     width: 80%;
     float: none;
@@ -161,9 +158,35 @@ main{
 
 @media (max-width: 700px) {
     main,
-    aside {
+    aside,
+    #projecten,
+    .vaardigheden,
+    .progameer-toekomst {
         display: block;
+        box-sizing: border-box;
         width: 100%;
+        height: auto;
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    #f1,
+    #project-foto,
+    #vaardigheden-foto,
+    #progameren-foto {
+        display: block;
+        box-sizing: border-box;
+        max-width: 100%;
+        height: auto;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #contacten {
+        box-sizing: border-box;
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
     }
 }
 

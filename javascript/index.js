@@ -20,7 +20,8 @@ function checkCookie() {
 
 const uur = new Date().getHours();
 
-if (uur >= 6 && uur < 12) {
+if (uur >= 6 && uur < 12
+) {
   alert("Goedemorgen");
 } else if (uur >= 12 && uur < 18) {
   alert("Goedemiddag");
