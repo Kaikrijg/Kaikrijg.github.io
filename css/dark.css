@@ -25,7 +25,17 @@
     color: black;
 }
 
+.dark-mode .form {
+    background-color: #1b1b1b;
+    color: white;
+    border-color: white;
+}
 
+.dark-mode .info {
+    background-color: #1b1b1b;
+    color: white;
+    border-color: white;
+}
 .dark-mode .table {
     background-color: #1b1b1b;
     color: white;
@@ -33,6 +43,12 @@
 }
 
 .dark-mode .h2 {
+    background-color: #1b1b1b;
+    color: white;
+    border-color: white;
+}
+
+.dark-mode .row {
     background-color: #1b1b1b;
     color: white;
     border-color: white;
