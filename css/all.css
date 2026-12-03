@@ -53,9 +53,29 @@
     background-color: rgb(242, 7, 7);
     color: rgb(0, 0, 0);
 }
+.navbar #demo:hover {
+    background-color: rgb(242, 7, 7);
+    color: rgb(0, 0, 0);
+}
 .navbar{
     transition-duration: 0.1s;
 }
+
+.navbar #demo{
+    display: inline-block;
+    vertical-align: middle;
+    margin: 5px;
+    padding: 6px 10px;
+    color: black;
+    font-size: 16px;
+    text-decoration: none;
+    border: 2px solid rgb(0, 00, 00);
+    background-color: #f7f3f3;
+    border-radius: 5px;
+    width: auto;
+    white-space: nowrap;
+}
+
 
 
 #contacten{
@@ -74,17 +94,36 @@
 }
 
 @media (max-width: 700px) {
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
     .menu-toggle {
         display: block;
+        margin-left: auto;
+        padding: 6px 12px;
+        border: 2px solid #000;
+        border-radius: 5px;
+        background-color: #f7f3f3;
+        font-size: 20px;
+        cursor: pointer;
     }
 
     .navbar a,
-    .navbar #dark {
+    .navbar #dark,
+    .navbar #demo {
         display: none;
     }
 
     .navbar.menu-open a,
-    .navbar.menu-open #dark {
+    .navbar.menu-open #dark,
+    .navbar.menu-open #demo {
         display: block;
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
     }
 }
+
