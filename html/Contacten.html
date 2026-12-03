@@ -15,12 +15,14 @@
 <body>
     <nav class="navbar">
         <img id="b" src="../foto's/b.jpg" alt="Hypercar van BMW">
+        <button class="menu-toggle" type="button" onclick="toggleMenu()" aria-label="Navigatiemenu openen">☰</button>
         <a onclick="indexlog()" href="index.html">Home</a>
         <a onclick="projectenlog()" href="index.html#projecten">Projecten</a>
         <a onclick="contactlog()" href="Contacten.html">Contact</a>
         <a onclick="hobbylog()" href="hobby's.html">Hobby's</a>
         <a onclick="vaardighedenlog()" href="vaardigheden.html">Vaardigheden</a>
         <button id="dark" onclick="myFunction()">Toggle dark mode</button>
+        <p id="demo"></p>
 
     </nav>
 
@@ -40,7 +42,8 @@
   <input type="tel" id="tel" name="tel" autocomplete="tel" inputmode="numeric" placeholder="Bijv. 06 12345678" oninput="this.value = this.value.replace(/[^0-9]/g, '')"><br/>
   <label for="info">Uw bericht:</label><br/>
     <textarea id="info" name="info" rows="4" cols="30"></textarea> <br/>
-<button onclick="submitForm()" type="button" id="verstuur">Verstuur</button></form>
+<button onclick="submitForm()" type="button" id="verstuur">Verstuur</button>
+</form>
 </section>
 
 <div class="info">
